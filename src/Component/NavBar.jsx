@@ -13,20 +13,9 @@ import djangoicon from '../assets/django-icon.png'
 import nexticon from '../assets/nextjs.png'
 import fluttericon from '../assets/flutter-icon.png'
 import devopsicon from '../assets/devops-icons.png'
-import career from '../assets/career.png'
-import blog from '../assets/blog.png'
-import portfolio from '../assets/portfolio.png'
-import gallery from '../assets/gallery.png'
 import { Link, useLocation } from "react-router-dom";
 
-// Pages with a WHITE hero where the navbar text must be dark until you scroll.
-// Add more routes here if needed, e.g. ["/contact-us", "/privacy-policy"]
-const LIGHT_HERO_ROUTES = ["/contact-us"];
-
-// [icon key, title, description, href]
-// Service hrefs are the URLs of the service pages: /services/<slug>
-// (slugs must match the keys in src/data/services/index.js)
-// Expertise hrefs are /expertise/<slug> (keys in src/data/expertise/index.js)
+const LIGHT_HERO_ROUTES = ["/contact-us", "/blog"];
 const SERVICES = [
   ["code", "Web Development", "Empower Your Vision with Dynamic Web Solutions.", "/services/web-development"],
   ["phone", "Mobile Development", "Elevate Your Vision through Innovative App Solutions.", "/services/mobile-development"],
@@ -45,12 +34,10 @@ const EXPERTISE = [
   ["flutter", "Flutter", "StarOps excels in innovative Flutter app development for businesses.", "/expertise/flutter"],
 ];
 
-// [title, image, href]
-const INSIGHT = [
-  ["Portfolio", portfolio, "/portfolio"],
-  ["Career", career, "/career"],
-  ["Blog", blog, "/blog"],
-  ["Gallery", gallery, "/gallery"],
+// top-level links shown next to "Features" [label, href]
+const EXTRA_LINKS = [
+  ["Career", "/career"],
+  ["Blog", "/blog"],
 ];
 
 // Icons that are image files
@@ -129,6 +116,8 @@ export default function Navbar() {
   const lightHero = LIGHT_HERO_ROUTES.includes(cleanPath);
   const light = lightHero && !solid && !open;
 
+  const isActive = (href) => path === href || path.startsWith(href + "/");
+
   const close = () => {
     setOpen(false);
     setFeat(false);
@@ -199,15 +188,6 @@ export default function Navbar() {
                   <div className="so-cols">
                     <Column title="SERVICES" items={SERVICES} onNavigate={onDesktopNavigate} />
                     <Column title="EXPERTISE" items={EXPERTISE} onNavigate={onDesktopNavigate} />
-                    <div className="so-insight">
-                      <h6>INSIGHT</h6>
-                      {INSIGHT.map(([name, img, href]) => (
-                        <NavItem className="so-item" href={href} key={name} onClick={onDesktopNavigate}>
-                          <div className="so-ic"><img src={img} alt={name} /></div>
-                          <b>{name}</b>
-                        </NavItem>
-                      ))}
-                    </div>
                   </div>
                   <div className="so-foot">
                     <NavItem href="/contact-us" onClick={onDesktopNavigate}>
@@ -219,6 +199,13 @@ export default function Navbar() {
                   </div>
                 </div>
               </li>
+              {EXTRA_LINKS.map(([name, href]) => (
+                <li key={name}>
+                  <Link className={`so-link ${isActive(href) ? "so-active" : ""}`} to={href}>
+                    {name}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </nav>
         </div>
@@ -277,20 +264,16 @@ export default function Navbar() {
                     </NavItem>
                   ))}
                 </MobileGroup>
-
-                <MobileGroup title="INSIGHT">
-                  <div className="so-m-insight">
-                    {INSIGHT.map(([name, img, href]) => (
-                      <NavItem className="so-mi" href={href} key={"i" + name} onClick={close}>
-                        <span className="so-mic"><img src={img} alt="" /></span>
-                        <span><b>{name}</b></span>
-                      </NavItem>
-                    ))}
-                  </div>
-                </MobileGroup>
               </div>
             </div>
           </li>
+          {EXTRA_LINKS.map(([name, href]) => (
+            <li key={name}>
+              <Link className={`so-m-link ${isActive(href) ? "so-active" : ""}`} to={href} onClick={close}>
+                {name}
+              </Link>
+            </li>
+          ))}
         </ul>
 
         <Link className="so-m-cta" to="/contact-us" onClick={close}>
@@ -324,7 +307,7 @@ const css = `
 .so-has-dd:hover .so-trigger svg{transform:rotate(180deg)}
 .so-pill{background:#fff;color:#000;border-radius:999px;padding:10px 18px;font-size:15px;text-decoration:none;white-space:nowrap;transition:background-color .4s ease,color .4s ease}
 
-/* ---- white-hero pages (e.g. /contact-us): dark text until the navbar turns solid ---- */
+/* ---- white-hero pages (e.g. /contact-us, /blog): dark text until the navbar turns solid ---- */
 .so-header.so-light{color:#07090d}
 .so-header.so-light nav a{color:#07090d}
 .so-header.so-light nav a.so-link:hover{background:#07090d;color:#fff}
@@ -337,19 +320,17 @@ const css = `
 .so-header.so-light .so-burger span{background:#07090d}
 
 /* mega menu */
-.so-mega{position:fixed;top:48px;left:40px;width:min(960px,calc(100vw - 80px));max-height:calc(100vh - 56px);overflow:auto;background:#fff;color:#111;border-radius:24px;padding:18px 20px 16px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.so-mega{position:fixed;top:48px;left:40px;width:min(760px,calc(100vw - 80px));max-height:calc(100vh - 56px);overflow:auto;background:#fff;color:#111;border-radius:24px;padding:18px 20px 16px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .so-has-dd:hover .so-mega,.so-has-dd:focus-within .so-mega{opacity:1;visibility:visible;transform:none}
 /* closed after clicking a link, until the mouse leaves the menu */
 .so-has-dd.so-dd-hide:hover .so-mega,.so-has-dd.so-dd-hide:focus-within .so-mega{opacity:0;visibility:hidden;transform:translateY(-8px)}
-.so-cols{display:grid;grid-template-columns:1.15fr 1.05fr .8fr;gap:20px}
+.so-cols{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
 .so-mega h6{margin:4px 0 14px;font-size:12px;letter-spacing:2.2px;font-weight:500}
 .so-header .so-mega a.so-item{display:flex;gap:12px;align-items:flex-start;margin-bottom:17px;color:#111;text-decoration:none}
 .so-ic{flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center}
 .so-ic img{width:28px;height:28px;object-fit:contain}
 .so-item b{display:block;font-size:16px;font-weight:500;margin-bottom:2px}
 .so-item p{margin:0;font-size:13.5px;line-height:1.3;color:#222}
-.so-insight .so-item{align-items:center;margin-bottom:20px}
-.so-insight .so-item b{font-weight:600;margin:0}
 .so-foot{border-top:1px solid #111;margin-top:4px;padding-top:12px;display:flex;justify-content:flex-end}
 .so-header .so-foot a{color:#111;font-size:16px;display:flex;gap:8px;align-items:center;text-decoration:none}
 
@@ -408,7 +389,6 @@ const css = `
   .so-mic img{width:26px;height:26px;object-fit:contain}
   .so-mi b{display:block;font-size:15.5px;font-weight:500}
   .so-mi small{display:block;margin-top:2px;font-size:12.5px;line-height:1.35;color:#9aa0b0}
-  .so-m-insight{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
 
   .so-m-cta{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#000;border-radius:999px;padding:15px 20px;font-size:17px;font-weight:500;text-decoration:none;flex:none}
 
@@ -417,13 +397,14 @@ const css = `
   .so-mobile.so-open .so-m-list > li:nth-child(1){animation-delay:.05s}
   .so-mobile.so-open .so-m-list > li:nth-child(2){animation-delay:.1s}
   .so-mobile.so-open .so-m-list > li:nth-child(3){animation-delay:.15s}
-  .so-mobile.so-open .so-m-cta{animation-delay:.22s}
+  .so-mobile.so-open .so-m-list > li:nth-child(4){animation-delay:.2s}
+  .so-mobile.so-open .so-m-list > li:nth-child(5){animation-delay:.25s}
+  .so-mobile.so-open .so-m-cta{animation-delay:.3s}
 }
 @keyframes soIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 @media(max-width:380px){
   .so-m-link{font-size:20px}
-  .so-m-insight{grid-template-columns:1fr}
 }
 @media(min-width:901px){.so-mobile{display:none !important}}
 @media(prefers-reduced-motion:reduce){

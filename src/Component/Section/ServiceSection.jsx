@@ -33,7 +33,7 @@ import squarespace from '../../assets/squarespace.png'
 import wix from '../../assets/wix.png'
 import wordpress from '../../assets/wordpress.png'
 import woocommerce from '../../assets/woocommerce.png'
-
+import {GoDotFill} from "react-icons/go";
 
 const LOGO_FILES = import.meta.glob("../../assets/tech/*.{png,svg,webp}", {
   eager: true,
@@ -261,7 +261,8 @@ function ServicesAccordion() {
       <div className="relative mx-auto grid max-w-[1750px] grid-cols-1 lg:grid-cols-[1fr_2fr] lg:gap-x-[clamp(48px,6.5vw,124px)]">
         {/* label */}
         <div className={`flex items-start gap-2 text-[clamp(11px,0.75vw,14px)] text-neutral-300 ${reveal}`} style={d(0)}>
-          <span className="text-[1.2em] leading-none">✦</span> What we craft
+          <GoDotFill className=" text-[#14e3c0]" />
+          What we craft
         </div>
 
         {/* heading */}
@@ -477,12 +478,7 @@ function TechLogo({ item }) {
   );
 }
 
-/*
-  TechExpertise layout
-  - phone  (< 640px):  label above heading, tabs 3x2, logos 3 per row
-  - tablet (640-1023): label | heading side by side, tabs 3x2 with dividers, logos 3 per row
-  - laptop (>= 1024):  tabs in ONE row of 6 with the sliding underline, logos 6 per row
-*/
+
 function TechExpertise() {
   const [active, setActive] = useState(0);
   const [sectionRef, inView] = useInView();
@@ -503,7 +499,7 @@ function TechExpertise() {
         {/* row 1 → label | heading (stacked on phones) */}
         <div className="grid grid-cols-1 sm:grid-cols-[1fr_2fr] sm:gap-x-[clamp(32px,6.5vw,124px)] lg:gap-x-[clamp(48px,6.5vw,124px)]">
           <div className={`flex items-start gap-2 text-[clamp(12px,0.75vw,14px)] text-neutral-300 ${reveal}`} style={d(0)}>
-            <span className="text-[1.2em] leading-none">✦</span> Technology &amp; expertise
+            <GoDotFill className="text-[#14e3c0]" /> Technology &amp; expertise
           </div>
 
           <h2

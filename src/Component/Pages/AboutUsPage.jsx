@@ -1,11 +1,11 @@
 import React, { useLayoutEffect, useRef } from "react";
-import bgvideo from "../../assets/about-image/video3.mp4";
+import bgvideo from "../../assets/about-image/video3.webm";
 import g1 from "../../assets/about-image/about-img-1.jpg";
-import g2 from "../../assets/about-image/about-img-2.jpg";
+import g2 from "../../assets/about-image/about-img-2.webp";
 import g3 from "../../assets/about-image/about-img-3.jpg";
-import g4 from "../../assets/about-image/about-img-4.jpg";
-import g5 from "../../assets/about-image/about-img-5.jpg";
-import g6 from "../../assets/about-image/about-img-6.jpg";
+import g4 from "../../assets/about-image/about-img-4.webp";
+import g5 from "../../assets/about-image/about-img-5.webp";
+import g6 from "../../assets/about-image/about-img-6.webp";
 import g7 from "../../assets/about-image/about-img-7.jpg";
 import g8 from "../../assets/about-image/about-img-8.jpg";
 import g9 from "../../assets/about-image/about-img-9.jpg";

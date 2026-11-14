@@ -1,26 +1,18 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
-/* Usage: <Navbar /> then <Hero /> at the top of your page.
-   Put your video link below (a direct .mp4 / .webm URL or an imported file). */
-import bgvideo from '../assets/bg-video-1.mp4';
+import bgvideo from "../assets/bg-video-1.webm";
 import AboutSection from "./Section/AboutSection";
 import ServicesSection from "./Section/ServiceSection";
 import IdeaSection from "./Section/IdeaSection";
 import ServicesCarousel from "./Section/ServicesCarousel";
-import webimage from '../assets/web-development.jpg';
-import mobileimage from '../assets/mobile-development.jpg';
-import devopsimage from '../assets/devops-development.jpg';
-import productimage from '../assets/product-development.jpg';
-import saasimage from '../assets/saas-development.jpg';
-import itstaffimage from '../assets/it-staff.jpg';
 import StepSection from "./Section/StepSection";
 import WhyUsSection from "./Section/WhyUsSection";
-import ReviewSection from "./Section/ReviewSection"
-import RecentsBlogs from './Common/RecentsBlogs'
+import ReviewSection from "./Section/ReviewSection";
+import RecentsBlogs from "./Common/RecentsBlogs";
 import recentblogsdata from "./Data/blog/blogs.json";
 import ContactUs from "./Section/ContactUsSections";
 import { Link } from "react-router-dom";
-const VIDEO_URL = "YOUR_VIDEO_LINK_HERE";
+
 
 const SERVICES = [
   ["01", "Mobile App Development", 0],
@@ -32,16 +24,72 @@ const SERVICES = [
 ];
 
 export default function Hero() {
+  const videoRef = useRef(null);
+
+  /* Ping-pong playback: play forward -> step backwards -> play forward ... */
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    // React doesn't always apply the `muted` attribute, which can block autoplay
+    video.muted = true;
+    video.defaultMuted = true;
+    video.play().catch(() => {});
+
+    let reversing = false;
+    let lastTs = 0;
+    let rafId = null;
+
+    const stepBack = () => {
+      if (!reversing) return;
+      const now = performance.now();
+      const dt = Math.max((now - lastTs) / 1000, 1 / 60);
+      lastTs = now;
+
+      const next = video.currentTime - dt;
+      if (next <= 0) {
+        reversing = false;
+        video.currentTime = 0;
+        video.play().catch(() => {});
+        return;
+      }
+      video.currentTime = next; // next step runs when 'seeked' fires
+    };
+
+    // Only request the next seek after the previous one has finished.
+    // Firing a seek every frame makes the browser cancel them and the video looks frozen.
+    const onSeeked = () => {
+      if (reversing) rafId = requestAnimationFrame(stepBack);
+    };
+
+    const onEnded = () => {
+      reversing = true;
+      video.pause();
+      lastTs = performance.now();
+      rafId = requestAnimationFrame(stepBack);
+    };
+
+    video.addEventListener("ended", onEnded);
+    video.addEventListener("seeked", onSeeked);
+
+    return () => {
+      reversing = false;
+      video.removeEventListener("ended", onEnded);
+      video.removeEventListener("seeked", onSeeked);
+      if (rafId) cancelAnimationFrame(rafId);
+    };
+  }, []);
+
   return (
     <>
       <style>{css}</style>
       <section id="hero" className="hero">
         <video
+          ref={videoRef}
           className="hero-video"
           src={bgvideo}
           autoPlay
           muted
-          loop
           playsInline
           preload="auto"
         />
@@ -84,15 +132,16 @@ export default function Hero() {
           </div>
         </div>
       </section>
-      <AboutSection/>
-      <ServicesSection/>
-      <IdeaSection/>
-      <ServicesCarousel/>
-      <StepSection/>
-      <WhyUsSection/>
-      <ReviewSection/>
+
+      <AboutSection />
+      <ServicesSection />
+      <IdeaSection />
+      <ServicesCarousel />
+      <StepSection />
+      <WhyUsSection />
+      <ReviewSection />
       <RecentsBlogs recents={recentblogsdata.recentblog} />
-      <ContactUs  />
+      <ContactUs />
     </>
   );
 }

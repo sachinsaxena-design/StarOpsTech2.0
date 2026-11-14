@@ -1,4 +1,4 @@
-import mobdev from '../../../assets/mobile-development.jpg'
+import mobdev from '../../../assets/mobile-development.webp'
 import mobcode from '../../../assets/mobcode.jpg'
 const heroImg = mobdev;
 const introImg = mobcode;

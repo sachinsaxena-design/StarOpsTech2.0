@@ -1,18 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import image1 from '../../assets/image1.jpg'
-import image2 from '../../assets/image2.jpg'
-import image3 from '../../assets/image3.jpg'
-import image4 from '../../assets/image4.jpg'
-import image5 from '../../assets/image5.jpg'
-import image6 from '../../assets/image6.jpg'
+import image1 from '../../assets/image1.webp'
+import image2 from '../../assets/image2.webp'
+import image3 from '../../assets/image3.webp'
+import image4 from '../../assets/image4.webp'
+import image5 from '../../assets/image5.webp'
+import image6 from '../../assets/image6.webp'
 import client1 from '../../assets/ContactVerse.png'
 import client2 from '../../assets/cxpoint.png'
 import client3 from '../../assets/Arcaptor.jpg'
 import client4 from '../../assets/six30labs.png'
 import client5 from '../../assets/ashok.jpeg'
 import client6 from '../../assets/nitin.png'
-
+import { GoAlert, GoDotFill } from "react-icons/go";
 const FONT_CSS = `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 .rv-sans { font-family: 'Inter', system-ui, sans-serif; }`;
 
@@ -158,7 +158,7 @@ export default function ReviewsSection() {
 
       <div className="relative mx-auto">
         <p className="flex items-center justify-center gap-2 text-[clamp(12px,0.95vw,17px)] font-medium tracking-[-0.01em]">
-          <Spark className="h-[1.15em] w-[1.15em]" />
+          <GoDotFill className="text-[#14e3c0]" />
           What our clients say
         </p>
 

@@ -2,21 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import Globe from "react-globe.gl"; // npm i react-globe.gl
 import worldMap from "../../../assets/about-image/countries.json"; // local world map (no network needed)
 
-/* ------------------------------------------------------------------
-   "Where to find us" — interactive dotted globe.
 
-   Setup:  npm i react-globe.gl
-   Usage:  import AboutUsLocation from "./AboutUs_location";
-           <AboutUsLocation />
-
-   Needs two things: `npm i react-globe.gl` and countries.json (world map)
-   saved next to your other images, matching the import path above.
-
-   - Auto-rotates; drag with the cursor to spin it in any direction.
-   - Auto-rotation pauses while dragging and resumes shortly after release.
-   - The "StarOps Technologies" label fades in whenever Noida faces the
-     viewer, and fades out when it rotates to the far side.
-------------------------------------------------------------------- */
 
 // Noida (same coordinates as the hero)
 const OFFICE = { lat: 28.48847, lng: 77.5071, name: "StarOps Technologies" };
@@ -222,7 +208,7 @@ export default function AboutUsLocation() {
       {/* text */}
       <div className="relative z-10 max-w-[1750px] lg:max-w-[46vw]">
         <div className={`al-rv ${inView ? "is-in" : ""} flex items-center gap-2 text-[clamp(14px,1.05vw,18px)] font-medium`}>
-          <Spark className="h-[1.1em] w-[1.1em]" />
+
           <span>Office</span>
         </div>
 

@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import FaqAccordion from "../Common/FAQSection";
-
+import { GoDotFill } from "react-icons/go";
 const CONTACT = {
     phone: "+91 7530882800",
     email: "contact@staropstech.com",
@@ -328,7 +328,7 @@ export default function ContactUsPage({ onSubmit }) {
                     <div className="flex flex-col gap-[clamp(28px,3.4vw,56px)] md:col-start-1 md:row-start-1 md:pt-[0.5em]">
                         <div className={cls()} style={d(300)}>
                             <div className="flex items-center gap-2 text-[clamp(12px,0.9vw,15px)] font-medium">
-                                <Spark className="h-[1.1em] w-[1.1em]" />
+                                <GoDotFill className='text-[#14e3c0]'/>
                                 <span>Contact us on</span>
                             </div>
                             <a href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className="mt-3 block w-fit text-[clamp(14px,1.05vw,18px)] text-neutral-600 transition-colors hover:text-[#07090d]">
@@ -341,7 +341,7 @@ export default function ContactUsPage({ onSubmit }) {
 
                         <div className={cls()} style={d(420)}>
                             <div className="flex items-center gap-2 text-[clamp(12px,0.9vw,15px)] font-medium">
-                                <Spark className="h-[1.1em] w-[1.1em]" />
+                                <GoDotFill className='text-[#14e3c0]'/>
                                 <span>Visit us</span>
                             </div>
                             <p className="mt-3 max-w-[12em] text-[clamp(15px,1.15vw,20px)] font-medium leading-[1.25] tracking-[-0.01em]">{CONTACT.company}</p>

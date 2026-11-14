@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Smartphone, Globe, Cloud, Layers, Boxes, Users } from "lucide-react";
-import mobileimage from "../../assets/mobile-development.jpg";
-import webimage from "../../assets/web-development.jpg";
-import devopsimage from "../../assets/devops-development.jpg";
-import saasimage from "../../assets/saas-development.jpg";
-import productimage from "../../assets/product-development.jpg";
-import itstaffimage from "../../assets/it-staff.jpg";
+import mobileimage from "../../assets/mobile-development.webp";
+import webimage from "../../assets/web-development.webp";
+import devopsimage from "../../assets/devops-development.webp";
+import saasimage from "../../assets/saas-development.webp";
+import productimage from "../../assets/product-development.webp";
+import itstaffimage from "../../assets/it-staff.webp";
 
 /* Each slide uses its own background photo. If `image` is empty, a gradient placeholder shows. */
 const SLIDES = [
@@ -13,7 +13,7 @@ const SLIDES = [
     title: "Mobile App Development",
     script: "Apps People Love",
     tag: "Mobile App Development",
-    stack: "Flutter / React Native / Swift",
+    stack: "Flutter / React Native / Swift",  
     image: mobileimage,
     icon: Smartphone,
     glow: "#14e3c0",

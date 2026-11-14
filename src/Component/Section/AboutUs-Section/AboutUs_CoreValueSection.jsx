@@ -11,7 +11,8 @@ import nextIcon from "../../../assets/nextjs.png";
 import devopsIcon from "../../../assets/devops-icon.png";
 import djangoIcon from "../../../assets/django-icon.png";
 import flutterIcon from "../../../assets/flutter-icon.png";
-
+import { RxDotFilled } from "react-icons/rx";
+import { GoDotFill } from "react-icons/go";
 
 const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
 const mix = (a, b, t) => Math.round(a + (b - a) * t);
@@ -216,7 +217,7 @@ function ValuesSection() {
       {/* header */}
       <div className="mx-auto flex max-w-[1750px] flex-col items-center text-center">
         <div className="cv-rv flex items-center gap-2 text-[clamp(14px,1.05vw,18px)] font-medium" style={{ "--d": "0ms" }}>
-          <Spark className="h-[1.1em] w-[1.1em]" />
+          <GoDotFill className="text-[#14e3c0]" />
           <span>Our core values</span>
         </div>
 
@@ -247,7 +248,7 @@ function ValuesSection() {
       {/* closing statement */}
       <div className="mx-auto mt-[clamp(72px,9vw,160px)] grid max-w-[1750px] gap-y-8 px-[clamp(12px,3vw,56px)] md:grid-cols-[minmax(0,26%)_minmax(0,1fr)] md:gap-x-[clamp(40px,7vw,112px)] md:px-[calc(8.6vw-1.7vw)]">
         <div className="cv-rv flex items-start gap-2 text-[clamp(14px,1.05vw,18px)] font-medium md:pt-[0.7em]">
-          <Spark className="mt-[0.15em] h-[1.1em] w-[1.1em]" />
+          <GoDotFill className="text-[#14e3c0]" />
           <span>Trusted by ambitious teams</span>
         </div>
 

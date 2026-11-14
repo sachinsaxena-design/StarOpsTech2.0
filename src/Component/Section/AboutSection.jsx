@@ -1,12 +1,8 @@
 import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import teamImg from "../../assets/cardimage.jpg";
+import teamImg from "../../assets/cardimage.webp";
 import leadImg from "../../assets/boy.png";
-// Replace these with your own images
-
-/* Usage: <Navbar /> <Hero /> <AboutSection />
-   Script font: add to your index.html <head>:
-   <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet"> */
+import { GoDotFill } from "react-icons/go";
 
 const TEXT =
   "Powered by technology, driven by innovation. We build scalable software solutions that help businesses grow and succeed in the digital world.";
@@ -84,9 +80,7 @@ export default function AboutSection() {
         <div className="ai-sticky">
           <div className="ai-meta">
             <span className="ai-meta-l">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="#111" aria-hidden="true">
-                <path d="M12 1c.6 6.4 4.6 10.4 11 11-6.4.6-10.4 4.6-11 11-.6-6.4-4.6-10.4-11-11C7.4 11.4 11.4 7.4 12 1z" />
-              </svg>
+              <GoDotFill className='text-[#14e3c0]' />
               Inside the Studio
             </span>
             <span className="ai-meta-c">(©20-26)</span>

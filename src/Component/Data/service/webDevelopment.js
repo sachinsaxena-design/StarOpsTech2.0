@@ -1,4 +1,4 @@
-import webdev from '../../../assets/about-image/about-img-6.jpg'
+import webdev from '../../../assets/about-image/about-img-6.webp'
 import codeimg from '../../../assets/about-image/webdev.jpg'
 const heroImg = webdev; 
 const introImg = codeimg; 

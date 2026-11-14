@@ -13,6 +13,7 @@ import firebase from '../../assets/firebase.png'
 import jenkins from '../../assets/jenkins.png'
 import tailwindcss from '../../assets/tailwindcss.png'
 import elasticsearch from '../../assets/elasticsearch.png'
+import {GoDot, GoDotFill} from "react-icons/go";
 
 const AVATAR_IMGS = [null, null, null, null, null];
 const SUPPORT_AVATAR = null;
@@ -463,7 +464,7 @@ export default function WhyUsSection() {
       {/* Framer container: 1576px max, ~83% of a 1900px screen */}
       <div className="mx-auto xl:w-[min(1576px,83%)]">
         <p className="flex items-center justify-center gap-2 text-[clamp(12px,0.95vw,17px)] font-medium tracking-[-0.01em]">
-          <Spark className="h-[1.15em] w-[1.15em]" />
+          <GoDotFill className="text-[#14e3c0]" />
           Why businesses choose StarOps
         </p>
 
@@ -567,7 +568,7 @@ function TrackRecordSection() {
         {/* left: eyebrow, heading, button */}
         <div className="lg:w-[53.6%] lg:pt-[1.4cqw]">
           <p className="flex items-center gap-2 font-medium tracking-[-0.01em]" style={fs(1.15, 14)}>
-            <Spark className="h-[1.05em] w-[1.05em]" />
+            <GoDotFill className="text-[#14e3c0]" />
             Our track record
           </p>
 

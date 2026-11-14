@@ -1,10 +1,10 @@
-import image1 from '../../assets/about-image/about-img-4.jpg'
-import image2 from '../../assets/mobileapp.jpg'
-import image3 from '../../assets/dev.jpg'
-import image4 from '../../assets/about-image/about-img-5.jpg'
-import image5 from '../../assets/about-image/about-img-6.jpg'
-import image6 from '../../assets/about-image/about-img-2.jpg'
-
+import image1 from '../../assets/about-image/about-img-4.webp'
+import image2 from '../../assets/mobileapp.webp'
+import image3 from '../../assets/dev.webp'
+import image4 from '../../assets/about-image/about-img-5.webp'
+import image5 from '../../assets/about-image/about-img-6.webp'
+import image6 from '../../assets/about-image/about-img-2.webp'
+import {GoDotFill} from "react-icons/go";
 // pos: optional Tailwind object-position class to control cropping per image
 const THUMBS = [
   { alt: "Web applications", src: image1, pos: "object-center" },
@@ -43,7 +43,7 @@ function Spark({ className = "" }) {
 function Thumb({ t, i }) {
   return (
     <li
-      className="hero-rise relative aspect-[5/3] min-w-0 overflow-hidden rounded-[clamp(10px,0.9vw,18px)]"
+      className="hero-rise relative aspect-5/3 min-w-0 overflow-hidden rounded-[clamp(10px,0.9vw,18px)]"
       style={{ animationDelay: `${700 + i * 70}ms` }}
     >
       <img
@@ -65,7 +65,7 @@ export default function IdeaSection() {
         {/* label: left on mobile, right on laptop */}
         <div className="hero-rise flex justify-start md:justify-end">
           <p className="flex items-center gap-2 text-[clamp(12px,0.95vw,17px)] font-medium tracking-[-0.01em]">
-            <Spark className="h-[1.1em] w-[1.1em]" />
+            <GoDotFill className="text-[#14e3c0]" />
             Software &amp; Product Engineering
           </p>
         </div>

@@ -1,5 +1,6 @@
-import React, { useState } from "react";
-import bgvideo from '../../assets/video2.mp4'
+import React, { useState, useEffect, useCallback } from "react";
+import bgvideo from "../../assets/video2.mp4";
+
 const VIDEO_URL = bgvideo;
 const EMAIL = "contact@staropstech.com";
 
@@ -24,8 +25,122 @@ const FIELDS = [
   { name: "email", label: "Email address", type: "email", placeholder: "Enter your email", autoComplete: "email", required: true },
 ];
 
+const EMPTY_FORM = { fullName: "", mobile: "", country: "", email: "", message: "" };
+
 const inputCls =
   "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-[13px] text-neutral-900 placeholder:text-neutral-400 outline-none transition focus:border-neutral-900 focus:ring-2 focus:ring-neutral-900/10";
+
+/* ---------- discovery call: pre-filled email ---------- */
+const MAIL_SUBJECT = "Discovery Call Request - StarOps Technologies";
+
+function buildMailBody(form) {
+  // uses whatever the visitor already typed in the form, so they don't have to retype it
+  const line = (label, value) => `${label}: ${value || ""}`;
+  return [
+    "Hello StarOps Team,",
+    "",
+    "I would like to book a discovery call to discuss my project.",
+    "",
+    line("Name", form.fullName),
+    line("Mobile", form.mobile),
+    line("Country", form.country),
+    line("Email", form.email),
+    "",
+    "Project details:",
+    form.message || "",
+    "",
+    "Preferred date and time for the call:",
+    "",
+    "",
+    "Thank you,",
+    form.fullName || "",
+  ].join("\n");
+}
+
+function openDiscoveryMail(form) {
+  const subject = encodeURIComponent(MAIL_SUBJECT);
+  const body = encodeURIComponent(buildMailBody(form));
+
+  // phones: let the default mail app handle it. Desktop: open Gmail compose directly.
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (isMobile) {
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+    return;
+  }
+  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(EMAIL)}&su=${subject}&body=${body}`;
+  window.open(gmail, "_blank", "noopener,noreferrer");
+}
+
+/* ---------- toast ---------- */
+const toastCss = `
+@keyframes cu-toast-in{from{opacity:0;transform:translate3d(0,-12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.cu-toast{animation:cu-toast-in .35s ease-out both}
+@keyframes cu-toast-bar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.cu-toast-bar{transform-origin:left;animation:cu-toast-bar var(--dur) linear forwards}
+@media (prefers-reduced-motion: reduce){.cu-toast,.cu-toast-bar{animation:none}}
+`;
+
+const TOAST_MS = 4500;
+
+function Toast({ toast, onClose }) {
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(onClose, TOAST_MS);
+    return () => clearTimeout(t);
+  }, [toast, onClose]);
+
+  if (!toast) return null;
+  const ok = toast.type === "success";
+
+  return (
+    <div className="pointer-events-none fixed inset-x-0 top-4 z-[100] flex justify-center px-4 sm:top-6">
+      <style>{toastCss}</style>
+      <div
+        key={toast.id}
+        role={ok ? "status" : "alert"}
+        aria-live={ok ? "polite" : "assertive"}
+        className="cu-toast pointer-events-auto relative flex w-full max-w-sm items-start gap-3 overflow-hidden rounded-xl bg-white p-4 pr-10 text-neutral-900 shadow-2xl shadow-black/40"
+      >
+        <span
+          className={`mt-0.5 grid h-6 w-6 flex-none place-items-center rounded-full text-white ${ok ? "bg-green-600" : "bg-red-600"}`}
+          aria-hidden="true"
+        >
+          {ok ? (
+            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M5 12.5l4.5 4.5L19 7.5" />
+            </svg>
+          ) : (
+            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 6v7M12 18h.01" />
+            </svg>
+          )}
+        </span>
+
+        <div className="min-w-0">
+          <p className="text-sm font-medium">{toast.title}</p>
+          <p className="mt-0.5 text-xs leading-snug text-neutral-600">{toast.message}</p>
+        </div>
+
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close notification"
+          className="absolute right-2.5 top-2.5 rounded-full p-1 text-neutral-400 transition hover:bg-neutral-100 hover:text-neutral-900"
+        >
+          <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+
+        {/* time-remaining bar */}
+        <span
+          className={`cu-toast-bar absolute bottom-0 left-0 h-0.5 w-full ${ok ? "bg-green-600" : "bg-red-600"}`}
+          style={{ "--dur": `${TOAST_MS}ms` }}
+        />
+      </div>
+    </div>
+  );
+}
 
 function ArrowIcon({ className = "h-4 w-4" }) {
   return (
@@ -36,9 +151,14 @@ function ArrowIcon({ className = "h-4 w-4" }) {
 }
 
 export default function ContactUs({ onSubmit }) {
-  const [form, setForm] = useState({ fullName: "", mobile: "", country: "", email: "", message: "" });
-  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
+  const [form, setForm] = useState(EMPTY_FORM);
+  const [status, setStatus] = useState("idle"); // idle | sending
   const [copied, setCopied] = useState(false);
+  const [toast, setToast] = useState(null);
+
+  const closeToast = useCallback(() => setToast(null), []);
+  const showToast = (type, title, message) =>
+    setToast({ id: Date.now(), type, title, message });
 
   const handleChange = (e) => setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
 
@@ -48,10 +168,12 @@ export default function ContactUs({ onSubmit }) {
     try {
       if (onSubmit) await onSubmit(form);
       else console.log("Contact form:", form); // TODO: connect your API / EmailJS / backend here
-      setStatus("sent");
-      setForm({ fullName: "", mobile: "", country: "", email: "", message: "" });
+      setForm(EMPTY_FORM);
+      showToast("success", "Message sent", "Thanks! We’ll get back to you soon.");
     } catch {
-      setStatus("error");
+      showToast("error", "Could not send", "Something went wrong. Please try again or email us directly.");
+    } finally {
+      setStatus("idle");
     }
   };
 
@@ -70,6 +192,8 @@ export default function ContactUs({ onSubmit }) {
       id="contact"
       className="relative isolate flex min-h-screen items-center justify-center overflow-hidden bg-[#0b0c10] px-4 py-12 text-white sm:px-6 sm:py-14 lg:px-8"
     >
+      <Toast toast={toast} onClose={closeToast} />
+
       {/* Background video */}
       <video
         className="absolute inset-0 -z-20 h-full w-full object-cover"
@@ -87,9 +211,7 @@ export default function ContactUs({ onSubmit }) {
         {/* Heading */}
         <div className="mx-auto mb-7 max-w-md text-center sm:mb-9">
           <p className="inline-flex items-center gap-2 text-sm font-medium">
-            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="#fff" aria-hidden="true">
-              <path d="M12 1c.6 6.4 4.6 10.4 11 11-6.4.6-10.4 4.6-11 11-.6-6.4-4.6-10.4-11-11C7.4 11.4 11.4 7.4 12 1z" />
-            </svg>
+            
             Connect with Us
           </p>
           <p className="mt-2 text-xs leading-relaxed text-white/85 sm:text-sm">
@@ -171,19 +293,6 @@ export default function ContactUs({ onSubmit }) {
                 </button>
               </div>
             </div>
-
-            <div aria-live="polite" className="mt-4 text-sm">
-              {status === "sent" && (
-                <p className="rounded-lg bg-green-50 px-3 py-2 text-green-700">
-                  Thanks! Your message has been sent. We’ll get back to you soon.
-                </p>
-              )}
-              {status === "error" && (
-                <p className="rounded-lg bg-red-50 px-3 py-2 text-red-700">
-                  Something went wrong. Please try again or email us directly.
-                </p>
-              )}
-            </div>
           </form>
 
           {/* Info column */}
@@ -205,15 +314,16 @@ export default function ContactUs({ onSubmit }) {
               ))}
             </ul>
 
-            <a
-              href="/contact"
+            <button
+              type="button"
+              onClick={() => openDiscoveryMail(form)}
               className="group mt-6 inline-flex items-center gap-3 rounded-full bg-white py-1 pl-4 pr-1 text-xs font-medium text-black transition hover:-translate-y-0.5"
             >
               Book a discovery call
               <span className="grid h-8 w-8 place-items-center rounded-full bg-black text-white transition group-hover:translate-x-0.5">
                 <ArrowIcon className="h-3.5 w-3.5" />
               </span>
-            </a>
+            </button>
           </div>
         </div>
       </div>

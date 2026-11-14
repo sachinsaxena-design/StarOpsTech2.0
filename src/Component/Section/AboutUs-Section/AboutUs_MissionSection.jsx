@@ -6,12 +6,7 @@ import client3 from "../../../assets/cxpoint.png";
 import client4 from "../../../assets/six30labs.png";
 import client5 from "../../../assets/ashok.jpeg";
 import client6 from "../../../assets/nitin.png";
-
-/* Client avatars, in stacking order (first = back, last = front).
-   fit: "cover"   -> photos, fill the tile
-        "contain" -> logos, shown whole with a little padding
-   bg:  tile background behind the image (logos with transparent areas need one;
-        use a dark bg like "#05070a" for white/light logos so they stay visible) */
+import {GoDotFill} from "react-icons/go";
 const CLIENTS = [
   { src: client1, fit: "contain", bg: "#d946ef" }, // ContactVerse (white logo on pink)
   { src: client2, fit: "cover", bg: "#ffffff" },
@@ -268,7 +263,7 @@ export default function MissionSection() {
       <div className="mx-auto grid max-w-[1750px] px-6 sm:px-10 md:px-[8.6vw] gap-x-[clamp(40px,7vw,112px)] gap-y-[clamp(32px,4vw,72px)] md:grid-cols-[minmax(0,26%)_minmax(0,1fr)]">
         {/* row 1 left: label */}
         <div className="ab-rv flex items-start gap-2 text-[clamp(14px,1.05vw,18px)] font-medium md:pt-[0.6em]" style={d(0)}>
-          <Spark className="mt-[0.15em] h-[1.1em] w-[1.1em]" />
+         <GoDotFill className=" text-[#14e3c0]" />
           <span>More than just a technology partner</span>
         </div>
 

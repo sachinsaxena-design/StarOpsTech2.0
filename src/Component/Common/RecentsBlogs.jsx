@@ -178,7 +178,7 @@ const RecentsBlogs = ({ heading, recents = [], eyebrow = "Latest New & Blogs", a
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-6">
           <div>
             <p className="flex items-center gap-[0.55em] font-normal tracking-[-0.01em]" style={{ fontSize: "clamp(15px,1.1vw,21px)" }}>
-              <span className="h-[0.6em] w-[0.6em] rounded-full bg-[#2f5bff]" aria-hidden="true" />
+              <span className="h-[0.6em] w-[0.6em] rounded-full bg-[#14e3c0]" aria-hidden="true" />
               {eyebrow}
             </p>
             <h2 className="mt-[0.5em] max-w-[12ch] font-semibold leading-[1.04] tracking-[-0.04em]" style={{ fontSize: "clamp(36px,3.05vw,58px)" }}>

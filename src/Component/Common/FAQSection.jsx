@@ -1,30 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from "react";
 
-/* ------------------------------------------------------------------
-   Reusable FAQ section.
-
-   Usage:
-     import FaqAccordion, { Accordion } from "./FaqAccordion";
-
-     <FaqAccordion
-       label="Have questions?"
-       items={[
-         { question: "What services do you offer?", answer: "..." },
-         { question: "How long does a project take?", answer: "..." },
-       ]}
-     />
-
-   Props (all optional except items):
-     items          [{ question: string, answer: string | ReactNode }]
-     label          small text next to the spark icon
-     heading        ReactNode shown on the left (default: "Find The answers")
-     defaultOpen    index open on first render (default: -1 = all closed)
-     multiple       true = several items can be open at once (default: false)
-     className      extra classes on the <section>
-
-   Need just the list with no heading column? Use <Accordion items={...} />.
-------------------------------------------------------------------- */
-
 const styles = `
 @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Playball&display=swap');
 .fq-sans   { font-family: 'Inter Tight', system-ui, sans-serif; }
@@ -202,10 +177,10 @@ export default function FaqAccordion({
       <div className="mx-auto grid max-w-[1750px] gap-x-[clamp(40px,7vw,112px)] gap-y-[clamp(28px,5vw,56px)] md:grid-cols-[minmax(0,26%)_minmax(0,1fr)]">
         {/* left: label + heading */}
         <div className="md:pt-[0.2em]">
-          <div className={`fq-rv ${inView ? "is-in" : ""} flex items-center gap-2 text-[clamp(13px,1.05vw,18px)] font-medium`}>
+          {/* <div className={`fq-rv ${inView ? "is-in" : ""} flex items-center gap-2 text-[clamp(13px,1.05vw,18px)] font-medium`}>
             <Spark className="h-[1.1em] w-[1.1em]" />
             <span>{label}</span>
-          </div>
+          </div> */}
 
           <h2 className={`fq-rv ${inView ? "is-in" : ""} mt-[clamp(12px,1.2vw,20px)] text-[clamp(44px,5.6vw,108px)] font-medium leading-[1.02] tracking-tighter`} style={{ "--d": "100ms" }}>
             {heading ?? (

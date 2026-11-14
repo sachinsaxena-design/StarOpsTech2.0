@@ -1,4 +1,4 @@
-import itconsult from '../../../assets/about-image/about-img-2.jpg'
+import itconsult from '../../../assets/about-image/about-img-2.webp'
 import itstaff from '../../../assets/itstaff.jpg'
 const heroImg = itconsult;
 const introImg = itstaff;

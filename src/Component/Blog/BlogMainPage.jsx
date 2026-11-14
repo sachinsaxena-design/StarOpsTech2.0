@@ -1,11 +1,10 @@
 import { Fragment, useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import blogData from "../Data/blog/blogs.json";
 import RenderProfile from "../Common/RenderProfile";
 import SEOHead from "../Common/SEOHead";
 import BlogPerformanceOptimizer from "../Common/BlogPerformanceOptimizer";
 import { ArrowRight, ArrowUpRight, Plus, SearchX } from "lucide-react";
-
 const INITIAL_VISIBLE = 8;
 const LOAD_MORE_STEP = 9;
 
@@ -414,13 +413,13 @@ const BlogMainPage = () => {
             <p className="mx-auto mt-5 max-w-xl text-base text-white/60 md:text-lg">
               Let's work together to turn your dream project into reality.
             </p>
-            <a
-              href="/contact"
+            <Link
+              to="/contact-us"
               className="mt-9 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition hover:bg-white/85"
             >
               Let's talk with us
               <ArrowUpRight className="h-4 w-4" />
-            </a>
+            </Link>
           </div>
         </section>
       </div>

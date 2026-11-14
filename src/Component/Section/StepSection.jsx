@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-
+import {GoDotFill} from "react-icons/go";
 
 const STEPS = [
   {
@@ -86,7 +86,7 @@ function Spark({ className = "", color = "currentColor" }) {
 function Label({ className = "", style }) {
   return (
     <p className={`flex items-center gap-2 text-[clamp(12px,0.95vw,17px)] font-medium tracking-[-0.01em] ${className}`} style={style}>
-      <Spark className="h-[1.15em] w-[1.15em]" />
+      <GoDotFill className="text-[#14e3c0]" />
       From concept to launch
     </p>
   );
