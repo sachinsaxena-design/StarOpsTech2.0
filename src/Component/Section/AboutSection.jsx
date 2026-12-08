@@ -136,8 +136,8 @@ export default function AboutSection() {
           </div>
 
           {/* opens WhatsApp with a ready-made message (visitor just taps Send) */}
-          <a
-            href={WHATSAPP_URL}
+          <Link
+            to={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="ai-chip"
@@ -161,7 +161,7 @@ export default function AboutSection() {
               <b>Discuss your projects</b>
               <small>Speak with the team lead</small>
             </span>
-          </a>
+          </Link>
         </div>
 
         <p className="ai-desc">

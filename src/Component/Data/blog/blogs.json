@@ -1,9 +1,75 @@
 {
   "topWriter": "dewang",
-  "recentblog": [74,73,72],
+  "recentblog": [79,78,77],
   "blogs": [
     {
+      "id": 79,
+      "component": "SeventyNine",
+      "title": "aws-s3-bucket-policies-explained-structure-real-examples-and-best-practices",
+      "seoTitle": "AWS S3 Bucket Policies Explained: Structure, Real Examples & Best Practices (Complete Guide)",
+      "seoKeywords": "AWS S3 bucket policy, S3 bucket policy examples, IAM policy vs bucket policy, resource-based policy, S3 Block Public Access, S3 enforce HTTPS policy, aws:SecureTransport, S3 cross-account access, S3 public read policy, S3 bucket ARN vs object ARN, S3 security best practices, IAM Access Analyzer for S3, least privilege, AWS S3 security, AWS access control",
+      "posterUrl": "https://cdn.staropstech.com/starops/Blogs/S3_Bucket_Policies/S3_Bucket_Policies.jpg",
+      "heading": "AWS S3 Bucket Policies Explained: Structure, Real Examples & Best Practices (Complete Guide)",
+      "description": "I explain how AWS S3 bucket policies work, how they differ from IAM policies, the anatomy of a policy, the bucket vs object ARN mistake, three real examples (public read, HTTPS only, cross-account access), Block Public Access, and best practices and mistakes to avoid.",
+      "author": "ansul",
+      "date": "8 December 2026",
+      "related": [78, 77, 76]
+    },
+    {
+      "id": 78,
+      "component": "SeventyEight",
+      "title": "top-10-free-developer-tools-you-can-self-host-on-your-home-lab",
+      "seoTitle": "Top 10 Free Developer Tools You Can Self-Host on Your Home Lab (Beginner's Guide)",
+      "seoKeywords": "self-hosted developer tools, home lab tools for developers, home lab setup, self-host Forgejo, Woodpecker CI, Jenkins home lab, code-server, PostgreSQL home server, Redis caching, Appwrite self-hosted, GlitchTip Sentry alternative, Grafana monitoring, Portainer Docker management, free open-source developer tools, old PC home server, HP EliteDesk home lab",
+      "posterUrl": "https://cdn.staropstech.com/starops/Blogs/Top_Ten_Free_Developer/poster.png",
+      "heading": "Top 10 Free Developer Tools You Can Self-Host on Your Home Lab",
+      "description": "I share 10 free, open-source developer tools you can self-host on a home lab, including Forgejo, Woodpecker CI, Jenkins, code-server, PostgreSQL, Redis, Appwrite, GlitchTip, Grafana and Portainer, along with a staged plan for which ones to install first on modest hardware.",
+      "author": "divyanshu",
+      "date": "4 December 2026",
+      "related": [77, 76, 75]
+    },
+    {
+      "id": 77,
+      "component": "SeventySeven",
+      "title": "understanding-safes-and-safe-permissions-in-cyberark",
+      "seoTitle": "Understanding Safes and Safe Permissions in CyberArk",
+      "seoKeywords": "CyberArk Safes, CyberArk Safe permissions, what is a Safe in CyberArk, how to create a Safe in PVWA, CyberArk Safe members, List Accounts, Retrieve Accounts, Use Accounts, Manage Safe Members, CyberArk PAM tutorial, Privileged Access Management, PVWA, Digital Vault, privileged account security, separation of duties, least privilege, CyberArk troubleshooting",
+      "posterUrl": "https://cdn.staropstech.com/starops/Blogs/CyberArk_Safes/cyberark_safe.jpg",
+      "heading": "Understanding Safes and Safe Permissions in CyberArk",
+      "description": "I explain what Safes are in CyberArk and why they matter, how Safe permissions and members work, how to create a Safe and assign access in PVWA, a practical team-based example, common permission issues, and best practices for managing Safes.",
+      "author": "sachin",
+      "date": "24 November 2026",
+      "related": [76, 75, 74]
+    },
+    {
+      "id": 76,
+      "component": "SeventySix",  
+      "title": "understanding-cyberark-pam-from-frontend-to-backend-components",
+      "seoTitle": "Understanding CyberArk PAM: From Frontend to Backend Components",
+      "seoKeywords": "CyberArk PAM, CyberArk tutorial for beginners, Privileged Access Management, PVWA, Password Vault Web Access, CyberArk Digital Vault, CyberArk Safes, Safe permissions, CPM Central Policy Manager, password rotation, password reconciliation, PSM Privileged Session Manager, PSMP SSH, CyberArk platforms, account onboarding, privileged account security, CyberArk troubleshooting",
+      "posterUrl": "https://cdn.staropstech.com/starops/Blogs/CyberArk_PAM/cyberark.jpg",
+      "heading": "Understanding CyberArk PAM: From Frontend to Backend Components",
+      "description": "I explore CyberArk Privileged Access Management from the frontend to the backend, covering PVWA, Safes and permissions, the Digital Vault, CPM, PSM and PSMP, platforms, account onboarding, how the components work together, and common troubleshooting issues.",
+      "author": "sachin",
+      "date": "17 November 2026",
+      "related": [75, 74, 73]
+    },
+    {
+      "id": 75,
+      "component": "SeventyFive",
+      "title": "aws-iam-roles-vs-iam-users-key-differences-examples-and-best-practices",
+      "seoTitle": "AWS IAM Roles vs IAM Users: Key Differences, Examples & Best Practices (Complete Guide)",
+      "seoKeywords": "AWS IAM roles vs users, IAM role vs IAM user, AWS IAM best practices, IAM trust policy, IAM permissions policy, AWS STS temporary credentials, EC2 instance profile, IAM role for EC2 S3 access, cross-account access AWS, federated access SSO, service-linked roles, least privilege, AWS access keys security, AWS MFA, AWS security",
+      "posterUrl": "https://cdn.staropstech.com/starops/Blogs/IAM_Roles_vs_IAM_Users/AWS_IAM_Role.jpg",
+      "heading": "AWS IAM Roles vs IAM Users: Key Differences, Examples & Best Practices (Complete Guide)",
+      "description": "I break down the difference between IAM users and IAM roles in AWS, covering long-term vs temporary credentials, trust and permissions policies, an EC2-to-S3 example, common role types, when to use each, and best practices and mistakes to avoid.",
+      "author": "ansul",  
+      "date": "28 October 2026",
+      "related": [74, 73, 72]
+    },
+    {
       "id": 74,
+      "component": "SeventyFour",
       "title": "implementing-role-based-access-control-in-nodejs",
       "seoTitle": "Implementing Role-Based Access Control in Node.js",
       "seoKeywords": "Role-Based Access Control, RBAC, RBAC Node.js, Node.js authorization, Express middleware, authorizeRoles middleware, authentication vs authorization, protect routes Express, user roles, admin and editor roles, 403 Forbidden, 401 Unauthorized, MongoDB Mongoose roles, backend security",
@@ -16,6 +82,7 @@
     },
     {
       "id": 73,
+      "component": "SeventyThree",
       "title": "building-a-smart-home-in-india-where-home-automation-meets-the-home-lab",
       "seoTitle": "Building a Smart Home in India: Where Home Automation Meets the Home Lab",
       "seoKeywords": "Home Assistant, home automation India, smart home India, home lab, self-hosted smart home, Home Assistant OS, Home Assistant automation example, Zigbee vs Wi-Fi, Zigbee coordinator, smart switch India, ceiling fan automation, motion sensor automation, water tank monitoring, local control smart home, Sonoff, DevOps",
@@ -28,6 +95,7 @@
     },
     {
       "id": 72,
+      "component": "SeventyTwo",
       "title": "kubernetes-poddisruptionbudgets-the-safety-net-your-production-pods-need",
       "seoTitle": "Kubernetes PodDisruptionBudgets: The Safety Net Your Production Pods Need",
       "seoKeywords": "Kubernetes PodDisruptionBudget, PDB, Kubernetes PDB example, minAvailable vs maxUnavailable, voluntary vs involuntary disruptions, kubectl drain, node drain stuck, Kubernetes high availability, pod anti-affinity, readiness probe, Kubernetes cluster upgrade, Kubernetes production checklist, Kubernetes maintenance, pod eviction, DevOps",
@@ -39,6 +107,7 @@
       "related": [71,70, 69]
     },{
       "id": 71,
+      "component": "SeventyOne",
       "title": "building-rest-apis-with-mongodb-express-and-nodejs",
       "seoTitle": "Building REST APIs with MongoDB, Express, and Node.js",
       "seoKeywords": "REST API, Node.js REST API, Express.js tutorial, MongoDB tutorial, Mongoose, MERN stack backend, CRUD operations, Express middleware, build REST API with Node.js, MongoDB Express Node.js, task management API, REST API with React, HTTP methods, backend development, JavaScript backend for beginners",
@@ -51,6 +120,7 @@
     },
     {
       "id": 70,
+      "component": "Seventy",
       "title": "aws-iam-policies-explained-managed-vs-customer-managed-vs-inline",
       "seoTitle": "AWS IAM Policies Explained: AWS Managed vs Customer Managed vs Inline Policies",
       "seoKeywords": "AWS IAM policies, AWS Managed policies, Customer Managed policies, Inline policies, IAM policy evaluation, AWS least privilege, IAM policy simulator, AWS security best practices, IAM roles and permissions, AWS resource ARN, IAM explicit deny, AWS access control, IAM policy JSON, AWS identity and access management, IAM for developers",
@@ -63,6 +133,7 @@
     },
     {
       "id": 69,
+      "component": "SixtyNine",
       "title": "mysql-explained-a-beginners-guide-to-relational-databases",
       "seoTitle": "MySQL Explained: A Beginner's Guide to Relational Databases",
       "seoKeywords": "MySQL tutorial, MySQL vs MongoDB, relational database basics, SQL for beginners, MySQL joins, primary key foreign key, MySQL CRUD operations, MySQL Node.js integration, RDBMS, database normalization, MySQL transactions, SQL queries, MySQL for full stack developers, structured query language, MySQL data types",
@@ -75,6 +146,7 @@
     },
     {
       "id": 68,
+      "component": "SixtyEight",
       "title": "do-i-really-need-a-nas",
       "seoTitle": "Do I Really Need a NAS? A Home Lab Buyer's Breakdown",
       "seoKeywords": "NAS vs external hard drive, Network Attached Storage, Synology DS224+, QNAP TS-264, TerraMaster F2-423, ASUSTOR Drivestor 2 Pro, home lab NAS, 2-bay vs 4-bay NAS, RAID 1 home storage, 2.5GbE NAS, NAS price India, DSM Synology, NAS backup strategy, home server storage, Docker NAS containers, self-hosted media server, NAS buying guide",
@@ -86,6 +158,7 @@
       "related": [67, 66, 65]
     },{
       "id": 67,
+      "component": "SixtySeven",
       "title": "production-api-outage-a-step-by-step-devops-problem-solving-approach",
       "seoTitle": "Production API Outage: A Step-by-Step DevOps Problem-Solving Approach",
       "seoKeywords": "production outage troubleshooting, Kubernetes troubleshooting, EKS debugging, 502 bad gateway, 504 gateway timeout, database connection pool, DB_POOL_SIZE, kubectl logs, kubectl describe pod, kubectl rollout undo, Prometheus Grafana monitoring, CloudWatch metrics, AWS production incident, DevOps incident response, root cause analysis, SRE troubleshooting framework, CI/CD deployment guardrails, canary deployment, blue-green deployment, production incident postmortem",
@@ -98,6 +171,7 @@
     },
     {
       "id": 66,
+      "component": "SixtySix",
       "title": "why-cp-r-wasnt-enough-building-a-safer-git-to-apache-deployment-workflow-with-rsync",
       "seoTitle": "Why cp -r Wasn't Enough: Building a Safer Git-to-Apache Deployment Workflow with Rsync",
       "seoKeywords": "rsync deployment, rsync --delete, Git deployment Apache, Git to Apache deployment, Apache deployment Ubuntu, Linux deployment, cp vs rsync, rsync dry run, Apache web server, Ubuntu server, GitHub deployment, deployment backup, deployment rollback, Apache2, production deployment, Git deployment workflow, website deployment, Linux server deployment",
@@ -110,6 +184,7 @@
     },
     {
       "id": 65,
+      "component": "SixtyFive",
       "title": "optimizing-api-calls-in-react-techniques-i-use-in-my-projects",
       "seoTitle": "Optimizing API Calls in React: Techniques I Use in My Projects",
       "seoKeywords": "React API optimization, optimizing API calls in React, React API performance, API calls React, React pagination, React debouncing, API request cancellation, AbortController React, React caching, TanStack Query, server-side filtering, API performance optimization, React performance, frontend API optimization, React best practices, API request management",
@@ -122,6 +197,7 @@
     },
     { 
       "id": 64, 
+      "component": "SixtyFour",
       "title": "from-multiple-fastapi-services-to-one-clean-deployment-with-aws-sam", 
       "seoTitle": "From Multiple FastAPI Services to One Clean Deployment: How I Built a Reusable AWS SAM Architecture", 
       "seoKeywords": "AWS SAM, FastAPI AWS Lambda, AWS Lambda, AWS SAM architecture, AWS CloudFormation, Lambda container images, Amazon ECR, API Gateway, AWS VPC, Lambda VPC, nested CloudFormation stacks, reusable infrastructure, infrastructure as code, IaC, FastAPI deployment, serverless architecture, AWS deployment, Lambda deployment, AWS Secrets Manager, AWS networking, microservices AWS, FastAPI microservices", 
@@ -134,6 +210,7 @@
     },
       {
       "id": 63,
+      "component": "SixtyThree",
       "title": "one-question-made-me-realize-git-isnt-the-only-version-control-system",
       "seoTitle": "One Question Made Me Realize Git Isn't the Only Version Control System",
       "seoKeywords": "Git alternatives, Version Control System, Git vs Mercurial, Git vs Perforce, Jujutsu, Sapling SCM, Fossil SCM, Mercurial, Perforce Helix Core, Plastic SCM, Diversion, AllSpice, Pijul, Darcs, Breezy, software engineering, distributed version control, monorepository, Git LFS, source control, developer tools, Git workflow, version control comparison, software development",
@@ -146,6 +223,7 @@
     },
     {
       "id": 62,
+      "component": "SixtyTwo",
       "title": "pagination-in-mongodb-skip-limit-vs-cursor-based-pagination",
       "seoTitle": "Pagination in MongoDB: Skip/Limit vs Cursor-Based Pagination – Which One Should You Use?",
       "seoKeywords": "MongoDB pagination, Skip Limit MongoDB, Cursor-Based Pagination, MongoDB skip(), MongoDB limit(), MongoDB cursor pagination, MongoDB performance, MongoDB indexing, NoSQL pagination, MongoDB API pagination, MongoDB tutorial, MongoDB best practices, MongoDB scalability, infinite scrolling, MongoDB _id, database pagination, backend development, MongoDB optimization",
@@ -158,6 +236,7 @@
     },
     {
       "id": 61,
+      "component": "SixtyOne",
       "title": "nginx-vs-apache-a-complete-guide",
       "seoTitle": "Nginx vs Apache: A Complete Guide",
       "seoKeywords": "Nginx, Apache, Nginx vs Apache, web server comparison, Apache HTTP Server, Nginx tutorial, reverse proxy, load balancer, PHP-FPM, .htaccess, web server architecture, event-driven server, process-based server, web hosting, Node.js deployment, WordPress hosting, Docker, microservices, Linux web server",
@@ -170,6 +249,7 @@
     },
     {
       "id": 60,
+      "component": "Sixty",
       "title": "mongodb-explained-a-beginners-guide-to-nosql-databases",
       "seoTitle": "MongoDB Explained: A Beginner's Guide to NoSQL Databases",
       "seoKeywords": "MongoDB, NoSQL, MongoDB tutorial, MongoDB for beginners, document database, BSON, MongoDB collections, MongoDB documents, MongoDB CRUD, SQL vs MongoDB, NoSQL database, MongoDB schema, MongoDB guide, MongoDB basics, database tutorial, MongoDB examples, MongoDB indexing, MongoDB aggregation",
@@ -182,6 +262,7 @@
     },
     {
       "id": 59,
+      "component": "FiftyNine",
       "title": "how-i-set-up-pi-hole-to-block-ads-across-my-entire-home-network",
       "seoTitle": "How I Set Up Pi-hole to Block Ads Across My Entire Home Network",
       "seoKeywords": "Pi-hole, Pi-hole Docker, CasaOS Pi-hole, DNS ad blocker, network-wide ad blocking, self-hosted DNS, Pi-hole setup, Docker Pi-hole, home lab Pi-hole, block ads on network, Pi-hole dashboard, DNS filtering, self-hosting, Jellyfin, Immich, Uptime Kuma, home server, Docker Compose Pi-hole",
@@ -194,6 +275,7 @@
     },
     {
       "id": 58,
+      "component": "FiftyEight",
       "title": "building-secure-aws-developer-workstation-site-to-site-vpn-nat-gateway",
       "seoTitle": "Building a Secure AWS Developer Workstation with Site-to-Site VPN & NAT Gateway",
       "seoKeywords": "AWS developer workstation, AWS site-to-site VPN, AWS NAT Gateway, Cisco Meraki VPN, AWS Virtual Private Gateway, private EC2 Windows, AWS private subnet, developer VPC, AWS VPN architecture, secure developer environment, AWS Windows workstation, GitHub IP allow list, enterprise AWS networking, AWS VPC tutorial",
@@ -206,6 +288,7 @@
     },
     {
       "id": 57,
+      "component": "FiftySeven",
       "title": "docker-export-import-vs-save-load",
       "seoTitle": "Docker Export/Import vs Save/Load – Complete Guide with Examples",
       "seoKeywords": "docker save vs export, docker load vs import, docker export import, docker save load, docker image backup, docker container snapshot, docker image transfer, docker export example, docker save example, docker commands, docker tutorial, docker offline deployment, docker image migration",
@@ -218,6 +301,7 @@
     },
     {
       "id": 56,
+      "component": "FiftySix",
       "title": "browser-storage-localstorage-and-sessionstorage",
       "seoTitle": "Browser Storage (LocalStorage & SessionStorage) – Complete Guide for Frontend Developers",
       "seoKeywords": "browser storage, localStorage, sessionStorage, web storage API, localStorage vs sessionStorage, JavaScript browser storage, React localStorage, sessionStorage example, frontend development, HTML5 storage, storing data in browser, client side storage",
@@ -230,6 +314,7 @@
     },
     {
       "id": 55,
+      "component": "FiftyFive",
       "title":  "homelab-push-notifications-using-uptime-kuma-and-pushover",
       "seoTitle": "Homelab Push Notifications Using Uptime Kuma and Pushover",
       "seoKeywords": "uptime kuma, pushover notifications, homelab monitoring, self-hosted alerts, casaos docker, uptime kuma pushover, server monitoring setup, push notifications ios android, docker container health, diy home server, home lab automation",
@@ -242,11 +327,12 @@
     },
     {
       "id": 54,
+      "component": "FiftyFour",
       "title": "redux-vs-context-api-why-redux-is-more-powerful",
       "seoTitle": "Redux vs Context API — Why Redux Is More Powerful for State Management",
       "seoKeywords": "redux vs context api, redux tutorial, react state management, redux toolkit, context api react, prop drilling, redux middleware, redux devtools, react redux guide, redux performance optimization",
       "posterUrl": "https://cdn.staropstech.com/starops/Blogs/redux_vs_context_api/redux_VS_context.jpg",
-      "heading": "Rxedux vs Context API — Why I Prefer Redux for Large-Scale State Management",
+      "heading": "Redux vs Context API — Why I Prefer Redux for Large-Scale State Management",
       "description": "Explore the key differences between Redux and Context API in React and understand when to use each approach for state management. This guide explains prop drilling, global state sharing, performance optimization, Redux Toolkit, middleware, scalability, and developer tools, helping you choose the right solution for building modern React applications.",
       "author": "sachin",
       "date": "19 May 2026",
@@ -254,6 +340,7 @@
   },
     {
         "id": 53,
+        "component": "FiftyThree",
         "title": "building-highly-available-mysql-innodb-cluster-on-amazon-linux",
         "seoTitle": "Building a Highly Available MySQL InnoDB Cluster on AWS Graviton",
         "seoKeywords": "mysql innodb cluster, mysql group replication, mysql router, AWS Graviton, mysql high availability, mysql shell, mysql cluster aws, mysql ec2 setup, mysql clone recovery, mysql ok_no_tolerance, mysql router bootstrap, devops mysql cluster",
@@ -267,6 +354,7 @@
     ,
     {
       "id": 52,
+      "component": "FiftyTwo",
       "title": "aws-snapshots-and-ami-guide",
       "seoTitle": "AWS EBS Snapshots & AMI Explained: Complete Guide for DevOps Engineers",
       "seoKeywords": "aws snapshots, ebs snapshot explained, aws ami guide, difference between ami and snapshot, aws backup strategy, ebs snapshot incremental backup,aws ami creation, aws disaster recovery, aws devops guide, snapshot vs ami",
@@ -279,6 +367,7 @@
     },
     {
       "id": 51,
+      "component": "FiftyOne",
       "title": "how-react-works-internally",
       "seoTitle": "How React Works Internally: Virtual DOM, Reconciliation & Fiber Architecture Explained",
       "seoKeywords": "how react works internally, react virtual dom, reconciliation in react, react fiber architecture, react rendering lifecycle, how jsx works, react hooks internals, react performance optimization, virtual dom vs real dom",
@@ -291,6 +380,7 @@
     },
     {
       "id": 50,
+      "component": "Fifty",
       "title": "understanding-memory-leaks-in-javascript",
       "seoTitle": "Understanding Memory Leaks in JavaScript & How to Fix Them (Complete Guide)",
       "seoKeywords": "memory leaks javascript, fix memory leaks js, javascript garbage collection, detect memory leaks chrome devtools, javascript performance optimization, prevent memory leaks react, js event listener memory leak, setInterval memory leak fix",
@@ -303,6 +393,7 @@
     },
     {
       "id": 49,
+      "component": "FortyNine",
       "title": "aws-amplify-github-ip-allowlist-fix",
       "seoTitle": "Fix AWS Amplify GitHub Deployment Failures with IP Allow List Restrictions",
       "seoKeywords": "aws amplify github ip allow list, amplify deployment failed github org ip restriction, fix amplify github 403 error, amplify iam role error github ip allow list, aws codebuild ip ranges github allowlist, amplify github integration issue, github organization ip allow list amplify fix",
@@ -315,6 +406,7 @@
     },
     {
        "id": 48,
+       "component": "FortyEight",
        "title": "deploy-fastapi-react-app-ubuntu-apache",
        "seoTitle": "Deploy FastAPI and React Application on Ubuntu with Apache, PostgreSQL and SSL",
        "seoKeywords": "fastapi deployment ubuntu, react deployment apache, deploy fastapi with gunicorn, fastapi react production setup, apache reverse proxy fastapi, postgresql fastapi setup, systemd fastapi service, letsencrypt apache ssl",
@@ -327,6 +419,7 @@
     },
     {
       "id": 47,
+      "component": "FortySeven",
       "title": "authentication-vs-authorization-in-backend-development",
       "seoTitle": "Authentication vs Authorization in Backend Development: Key Differences Explained",
       "seoKeywords": "authentication vs authorization, backend authentication, backend authorization, jwt authentication, oauth authorization, role based access control, api authentication security, backend security concepts",
@@ -339,6 +432,7 @@
     },
     {
       "id": 46,
+      "component": "FortySix",
       "title": "server-side-rendering-vs-client-side-rendering",
       "seoTitle": "Server-Side Rendering vs Client-Side Rendering: Which One Should You Use?",
       "seoKeywords": "server side rendering vs client side rendering, ssr vs csr, react ssr vs csr, nextjs server side rendering, client side rendering advantages, web rendering strategies, seo with server side rendering",
@@ -351,6 +445,7 @@
     },
     {
       "id": 45,
+      "component": "FortyFive",
       "title": "diagnosing-gpu-starvation-ai-video-pipeline-optimization",
       "seoTitle": "Diagnosing GPU Starvation: Unlocking Real Performance in AI Pipelines",
       "seoKeywords": "gpu starvation, gpu pipeline bottleneck, ai video pipeline optimization, cuda pipeline optimization, gpu decode encode nvidia, pci-e bottleneck gpu, ai inference optimization, gpu memory transfer bottleneck",
@@ -363,6 +458,7 @@
     },
     {
        "id": 44,
+       "component": "FortyFour",
        "title": "production-grade-deployment-docker-apache-ssl-subdomains",
        "seoTitle": "Production-Grade Deployment with Docker, Apache, Subdomains & SSL",
        "seoKeywords": "docker production deployment, apache reverse proxy docker, docker ssl letsencrypt, subdomain routing docker, vite react docker deployment, nodejs backend docker, production server setup ubuntu",
@@ -375,6 +471,7 @@
     },
     {
         "id": 43,
+        "component": "FortyThree",
         "title": "automating-mysql-cluster-setup-using-ansible-roles",
         "seoTitle": "Automating MySQL Cluster Setup Using Ansible Roles on AWS",
         "seoKeywords": "mysql cluster ansible, ansible mysql cluster setup, mysql ndb cluster automation, ansible roles mysql, mysql cluster aws, self managed mysql cluster",
@@ -387,6 +484,7 @@
     },
     {
       "id": 42,
+      "component": "FortyTwo",
       "title": "self-hosting-immich-with-casaos",
       "seoTitle": "Self-Hosting Immich with CasaOS – Build a Private Family Photo Server",
       "seoKeywords": "immich self hosted, casaos immich setup, self hosted photo server, home lab immich, google photos alternative, family photo backup server",
@@ -399,6 +497,7 @@
     },
     {
       "id": 41,
+      "component": "FortyOne",
       "title": "monolithic-vs-microservices-architecture",
       "seoTitle": "Monolithic vs Microservices Architecture – When and Why to Choose Each",
       "seoKeywords": "monolithic architecture, microservices architecture, monolith vs microservices, backend architecture comparison, software architecture patterns, scalable backend systems, microservices vs monolith",
@@ -411,6 +510,7 @@
     },
     {
       "id": 40,
+      "component": "Forty",
       "title": "from-clone-to-clean-code-eslint-journey",
       "seoTitle": "From Clone to Clean Code – A Developer’s Journey with ESLint",
       "seoKeywords": "eslint tutorial, eslint setup guide, clean code with eslint, eslint html report, eslint linting workflow, javascript linting, frontend code quality",
@@ -423,6 +523,7 @@
     },
     {
       "id": 39,
+      "component": "ThirtyNine",
       "title": "wordpress-site-migration-to-new-server",
       "seoTitle": "WordPress Site Migration to a New Server – Complete Step-by-Step Guide",
       "seoKeywords": "wordpress site migration, migrate wordpress to new server, wordpress manual migration, wordpress apache configuration, wordpress ssl setup, wordpress database migration, move wordpress without downtime",
@@ -435,6 +536,7 @@
     },
     {
       "id": 38,
+      "component": "ThirtyEight",
       "title": "bringing-my-home-server-to-the-internet",
       "seoTitle": "Bringing My Home Server to the Internet Securely with Cloudflare Tunnel",
       "seoKeywords": "home server cloudflare tunnel, bring home server online, cloudflare zero trust homelab, secure home server access, cloudflared ubuntu setup, no port forwarding home server",
@@ -447,6 +549,7 @@
     },
     {
       "id": 37,
+      "component": "ThirtySeven",
       "title": "why-you-should-use-fetch-instead-of-axios-modern-browsers",
       "seoTitle": "Why You Should Use Fetch Instead of Axios | Modern Browser Guide",
       "seoKeywords": "fetch vs axios, fetch api guide, axios alternative, javascript fetch tutorial, modern web api, fetch streaming api, abortcontroller fetch, native fetch performance",
@@ -459,6 +562,7 @@
     },
     {
       "id": 36,
+      "component": "ThirtySix",
       "title": "renewing-and-installing-wildcard-ssl-certificate-on-apache-complete-guide",
       "seoTitle": "Renewing & Installing Wildcard SSL Certificate on Apache | Complete Guide",
       "seoKeywords": "wildcard ssl, apache ssl setup, ssl certificate renewal, ubuntu apache https, pfx to crt key conversion, wildcard certificate apache, openssl commands, ssl chain certificate, linux server security, apache https configuration",
@@ -471,6 +575,7 @@
     },
     {
       "id": 35,
+      "component": "ThirtyFive",
       "title": "automated-apache-down-alert-using-systemd-and-bash-script-complete-setup-guide",
       "seoTitle": "Automated Apache Down Alert Using systemd & Bash Script | Complete Setup Guide",
       "seoKeywords": "apache, apache monitoring, apache downtime alert, systemd timer, systemd service, bash script, microsoft teams webhook, apache alert system, server monitoring, linux automation, apache down detection",
@@ -483,6 +588,7 @@
     },
     {
       "id": 34,
+      "component": "ThirtyFour",
       "title": "ensuring-python-code-quality-on-macos-with-pylint",
       "seoTitle": "Ensuring Python Code Quality on macOS with Pylint",
       "seoKeywords": "python, pylint, macos, code quality, static analysis, python linting, brew install pylint, python best practices, python development tools, code quality automation",
@@ -495,6 +601,7 @@
     },
     {
       "id": 33,
+      "component": "ThirtyThree",
       "title": "why-you-should-use-functional-components-instead-of-class-components-in-react",
       "seoTitle": "Why You Should Use Functional Components Instead of Class Components in React",
       "seoKeywords": "react functional components, react class components, react hooks, useState, useEffect, custom hooks, react performance, react best practices, modern react, react memo, react beginner guide",
@@ -507,6 +614,7 @@
     },
     {
       "id": 32,
+      "component": "ThirtyTwo",
       "title": "welcome-to-my-home-lab-adventures",
       "seoTitle": "Welcome to My Home Lab Adventures",
       "seoKeywords": "home lab, linux server, ubuntu setup, casaos, zima board, docker home server, self-hosted apps, jellyfin, obsidian, immich, hp elitedesk, diy server, rufus, ubuntu installation, linux beginner guide",
@@ -519,6 +627,7 @@
     },
     {
       "id": 31,
+      "component": "ThirtyOne",
       "title": "mysql-migration-guide-moving-from-ubuntu-server-to-aws-graviton-ec2-step-by-step",
       "seoTitle": "MySQL Migration Guide: Moving from Ubuntu Server to AWS Graviton EC2 (Step-by-Step)",
       "seoKeywords": "mysql migration, aws graviton, migrate mysql to ec2, ubuntu to aws, mysqldump, mysql backup restore, scp transfer, secure mysql installation, graviton ec2, arm64 mysql",
@@ -531,6 +640,7 @@
     },
     {
       "id": 30,
+      "component": "Thirty",
       "title": "getting-started-with-terraform-on-ubuntu-step-by-step-guide",
       "seoTitle": "Getting Started with Terraform on Ubuntu: Step by Step Guide",
       "seoKeywords": "terraform ubuntu guide, terraform aws setup, terraform installation ubuntu, terraform aws cli configuration, terraform main.tf example, terraform variables.tf guide, terraform output.tf tutorial, terraform vpc creation example, terraform infrastructure as code, terraform apply aws, terraform destroy aws, terraform beginners guide, terraform remote state s3",
@@ -543,6 +653,7 @@
     },
     {
       "id": 29,
+      "component": "TwentyNine",
       "title": "dynamic-inventory-in-ansible-simple-guide-for-beginners",
       "seoTitle": "Dynamic Inventory in Ansible — Simple Guide (for Beginners)",
       "seoKeywords": "ansible dynamic inventory, ansible aws ec2 plugin, dynamic inventory aws, ansible inventory automation, ansible aws ec2 tags, ansible groups ec2 instances, ansible aws inventory example, ansible ap-south-1 dynamic inventory, ansible playbook aws, ansible boto boto3 setup, ansible inventory yaml aws, ansible ec2 automation, dynamic inventory beginners guide ansible",
@@ -555,6 +666,7 @@
     },
     {
       "id": 28,
+      "component": "TwentyEight",
       "title": "automating-ssl-certificate-expiry-alerts-to-microsoft-teams-with-bash-and-openssl",
       "seoTitle": "Automating SSL Certificate Expiry Alerts to Microsoft Teams with Bash & OpenSSL",
       "seoKeywords": "ssl certificate expiry alert, bash ssl script, openssl check certificate expiry, ssl monitoring with bash, microsoft teams webhook ssl alert, ssl expiry automation linux, ssl certificate health check, apache ssl domains check, proactive ssl monitoring, ssl expiry cron job, ssl certificate expiry notification bash script, ssl alerts devops, ssl expiry teams notification",
@@ -567,6 +679,7 @@
     },
     {
       "id": 27,
+      "component": "TwentySeven",
       "title": "working-with-vim-buffers-efficient-file-switching-and-management",
       "seoTitle": "Working with Vim Buffers: Efficient File Switching and Management",
       "seoKeywords": "vim buffers, vim buffer tutorial, how to switch buffers in vim, vim hidden buffers, vim :ls, vim :bnext, vim buffer navigation, vim buffer commands, vimrc set hidden, vim buffer vs arglist, vim multitasking, vim buffer tricks, vim devops, vim productivity tips, vim open multiple files, vim splits and tabs, vim buffer cleanup",
@@ -579,6 +692,7 @@
     },
     {
       "id": 26,
+      "component": "TwentySix",
       "title": "vim-basics-for-developers-getting-started-with-vim-editor",
       "seoTitle": "Vim Basics for Developers: Getting Started with Vim Editor",
       "seoKeywords": "vim tutorial, vim basics, getting started with vim, vim for developers, vim editor commands, vim navigation, vim insert mode, vim normal mode, vim cheat sheet, vim configuration, vimrc file, how to use vim, best vim practices, vim keybindings, terminal editor vim, efficient coding with vim, vim commands for beginners, mastering vim, vim productivity tips, linux vim usage",
@@ -591,6 +705,7 @@
     },
     {
       "id": 25,
+      "component": "TwentyFive",
       "title": "aws-ec2-in-private-subnet-how-to-serve-web-traffic-securely",
       "seoTitle": "AWS EC2 in Private Subnet: How to Serve Web Traffic Securely",
       "seoKeywords": "aws private subnet, ec2 private subnet, aws alb private ec2, nat gateway aws, aws vpc tutorial, secure web traffic aws, application load balancer ec2, web server in private subnet, aws internet gateway, aws route tables, aws subnet setup, alb for private ec2, nat gateway vs internet gateway, aws nginx apache alb, ec2 user data apache nginx, alb http target group, aws private networking, secure cloud infrastructure aws, aws private ec2 architecture",
@@ -603,6 +718,7 @@
     },
     {
       "id": 24,
+      "component": "TwentyFour",
       "title": "a-guide-to-using-certbot-with-dns-challenges",
       "seoTitle": "A Guide to Using Certbot with DNS Challenges",
       "seoKeywords": "certbot tutorial, certbot dns challenge, secure domains with certbot, certbot ssl tls, certbot dns setup, dig txt certbot, certbot with apache, certbot with nginx, dns txt certbot verification, dns validation ssl, manual certbot dns challenge, certbot options explained, certbot multiple domains, certbot server restart, certbot for developers, securing domains with certbot, acme challenge certbot, certbot dns automation, certbot ssl best practices, certbot web development guide",
@@ -615,6 +731,7 @@
     },
     {
       "id": 23,
+      "component": "TwentyThree",
       "title": "docker-containers-your-trusty-traveling-chef's-kitchen",
       "seoTitle": "Docker Containers: Your Trusty Traveling Chef's Kitchen",
       "seoKeywords": "ngrok tutorial, ngrok setup guide, Share localhost with ngrok, ngrok installation steps, Expose localhost online, ngrok configuration, ngrok for developers, localhost to public URL, ngrok for web developers, ngrok quick setup, ngrok tunnel creation, localhost sharing tutorial, ngrok security best practices, ngrok with CI/CD, ngrok and DevOps integration, Public access to localhost, ngrok server setup, ngrok installation prerequisites, ngrok and webhook testing, ngrok for API development.",
@@ -627,6 +744,7 @@
     },
     {
       "id": 22,
+      "component": "TwentyTwo",
       "title": "replicaset-vs-replicacontroller",
       "seoTitle": "The Tale of the Kubernetes Controllers: ReplicaSet vs. ReplicaController",
       "seoKeywords": "ngrok tutorial, ngrok setup guide, Share localhost with ngrok, ngrok installation steps, Expose localhost online, ngrok configuration, ngrok for developers, localhost to public URL, ngrok for web developers, ngrok quick setup, ngrok tunnel creation, localhost sharing tutorial, ngrok security best practices, ngrok with CI/CD, ngrok and DevOps integration, Public access to localhost, ngrok server setup, ngrok installation prerequisites, ngrok and webhook testing, ngrok for API development.",
@@ -639,6 +757,7 @@
     },
     {
       "id": 21,
+      "component": "TwentyOne",
       "title": "ngrok-made-simple-share-your-localhost-like-a-superhero-in-seconds",
       "seoTitle": "ngrok Made Simple: Share Your Localhost Like a Superhero in Seconds",
       "seoKeywords": "ngrok tutorial, ngrok setup guide, Share localhost with ngrok, ngrok installation steps, Expose localhost online, ngrok configuration, ngrok for developers, localhost to public URL, ngrok for web developers, ngrok quick setup, ngrok tunnel creation, localhost sharing tutorial, ngrok security best practices, ngrok with CI/CD, ngrok and DevOps integration, Public access to localhost, ngrok server setup, ngrok installation prerequisites, ngrok and webhook testing, ngrok for API development.",
@@ -651,6 +770,7 @@
     },
     {
       "id": 20,
+      "component": "Twenty",
       "title": "mastering-sonarqube-a-step-by-step-installation-guide",
       "seoTitle": "Mastering SonarQube: A Step-by-Step Installation Guide",
       "seoKeywords": "SonarQube installation, SonarQube setup guide, Install SonarQube tutorial, SonarQube configuration, SonarQube best practices, Continuous code quality, SonarQube for DevOps, SonarQube integration, Code quality analysis, SonarQube on Docker, SonarQube installation steps, CI/CD with SonarQube, SonarQube server setup, SonarQube for developers, SonarQube tutorial, SonarQube installation prerequisites, SonarQube and Jenkins integration, SonarQube on AWS, SonarQube on-premise installation, SonarQube security analysis.",
@@ -663,6 +783,7 @@
     },
     {
       "id": 19,
+      "component": "Nineteen",
       "title": "How_to_Secure_Your_Website_with_Free_SSL",
       "seoTitle": "How to Secure Your Website with Free SSL Certification Using Let's Encrypt and Nginx",
       "seoKeywords": "",
@@ -675,6 +796,7 @@
     },
     {
       "id": 18,
+      "component": "Eighteen",
       "title": "Getting_Started_with_Tailwind_CSS",
       "seoTitle": "Getting Started with Tailwind CSS in React: Customizing Colors",
       "seoKeywords": "",
@@ -687,6 +809,7 @@
     },
     {
       "id": 17,
+      "component": "Seventeen",
       "title": "The_Ansible_Automation_Advantage",
       "seoTitle": "Simplify, Scale, Succeed: The Ansible Automation Advantage",
       "seoKeywords": "",
@@ -699,6 +822,7 @@
     },
     {
       "id": 16,
+      "component": "Sixteen",
       "title": "How_to_Implement_a_CDN_via_Amazon_S3_to_Reduce_Data_Transfer_Costs_and_Improve_Performance,_Scalability,_Reliability,_and_Security",
       "seoTitle": "How to Implement a CDN via Amazon S3 to Reduce Data Transfer Costs and Improve Performance, Scalability, Reliability, and Security",
       "seoKeywords": "",
@@ -712,6 +836,7 @@
     },
     {
       "id": 15,
+      "component": "Fifteen",
       "title": "Incremental_Backup_in_MySQL",
       "seoTitle": "Incremental Backup in MySQL: A Magical Journey",
       "seoKeywords": "",
@@ -725,6 +850,7 @@
     },
     {
       "id": 14,
+      "component": "Fourteen",
       "title": "toastify-made-simple",
       "seoTitle": "Toastify Made Simple: A Beginner's Guide Overflowing with Easy-to-Follow Code Examples!",
       "seoKeywords": "",
@@ -737,6 +863,7 @@
     },
     {
       "id": 13,
+      "component": "Thirteen",
       "title": "automating-ec2-start-stop-with-lambda-and-cloudWatch",
       "seoKeywords": "",
       "seoTitle": "How I Slashed My AWS Bill by Automating EC2 Start/Stop with Lambda and CloudWatch",
@@ -749,6 +876,7 @@
     },
     {
       "id": 12,
+      "component": "Twelve",
       "title": "linux-from-kernel-to-complete-operating-system",
       "seoKeywords": "",
       "seoTitle": "Understanding Linux: From Kernel to Complete Operating System",
@@ -761,6 +889,7 @@
     },
     {
       "id": 11,
+      "component": "Eleven",
       "title": "navigating-non-standard-directories",
       "seoTitle": "Unraveling Linux: Navigating Non-Standard Directories",
       "seoKeywords": "",
@@ -773,6 +902,7 @@
     },
     {
       "id": 10,
+      "component": "Ten",
       "title": "from-unix-to-linux-a-journey-of-open-source-evolution",
       "seoTitle": "From UNIX to Linux: A Journey of Open-Source Evolution",
       "seoKeywords": "",
@@ -785,6 +915,7 @@
     },
     {
       "id": 9,
+      "component": "Nine",
       "title": "unveiling-the-secrets-of-your-computer's-storage-room",
       "seoTitle": "Unveiling the Secrets of Your Computer's Storage Room",
       "seoKeywords": "",
@@ -797,6 +928,7 @@
     },
     {
       "id": 8,
+      "component": "Eight",
       "title": "decoding-the-usr-directory",
       "seoTitle": "Decoding the /usr Directory",
       "seoKeywords": "",
@@ -809,6 +941,7 @@
     },
     {
       "id": 7,
+      "component": "Seven",
       "title": "seven-must-have-vscode-extension",
       "seoTitle": "Seven must have vscode extension for vscode",
       "seoKeywords": "",
@@ -821,6 +954,7 @@
     },
     {
       "id": 6,
+      "component": "Six",
       "title": "journey-through-the-memory-directory",
       "seoTitle": "Journey Through the Memory Directory",
       "seoKeywords": "",
@@ -833,6 +967,7 @@
     },
     {
       "id": 5,
+      "component": "Five",
       "title": "exploring-linux-data-directory",
       "seoTitle": "Exploring linux data directory",
       "seoKeywords": "",
@@ -845,6 +980,7 @@
     },
     {
       "id": 4,
+      "component": "Four",
       "title": "understanding-the-configuration-directory",
       "seoTitle": "Understanding the configuration directory",
       "seoKeywords": "",
@@ -857,6 +993,7 @@
     },
     {
       "id": 3,
+      "component": "Three",
       "title": "binary-files-and-intricacies-of-system-directories",
       "seoTitle": "Binary files and intricacies of system directories",
       "seoKeywords": "",
@@ -869,6 +1006,7 @@
     },
     {
       "id": 2,
+      "component": "Two",
       "title": "file-systems-and-linux-hierarchy-standards",
       "seoTitle": "File systems and linux hierarchy standards",
       "seoKeywords": "",
@@ -881,6 +1019,7 @@
     },
     {
       "id": 1,
+      "component": "One",
       "title": "a-journey-with-homebrew",
       "seoTitle": "A journey with homebrew",
       "seoKeywords": "Homebrew, macOS, new Mac setup, developer tools, macOS developer guide, Homebrew tutorial, Mac developer journey",
